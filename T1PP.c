@@ -186,6 +186,7 @@ void registrarSaida() {
     float total = calcularValor(types[i], time);
     income += total;
     printf("Valor a pagar: R$ %0.2f\n", total);
+    occupied[i] = FALSE;
 }
 
 //Lista veículos

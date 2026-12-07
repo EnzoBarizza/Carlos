@@ -1,0 +1,7 @@
+RELATÓRIO DO DIA
+Total arrecado: R$ 5.00
+Veiculos atendidos: 1
+Tipo mais frequente: Moto (1)
+SAIDAS
+13h  123ABC  Moto  Entrada 12h  Saída 13h  1h  R$ 5.00
+CANCELAMENTOS
